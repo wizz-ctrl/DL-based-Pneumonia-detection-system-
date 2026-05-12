@@ -1,0 +1,60 @@
+{
+    "best_configuration": {
+        "optimizer": "Adam",
+        "activation": "LeakyReLU",
+        "learning_rate": 0.001
+    },
+    "best_performance": {
+        "test_accuracy": 80.76923076923077,
+        "f1_score": 0.8617511520737328,
+        "test_f1": 0.8617511520737328
+    },
+    "optimizer_results": [
+        {
+            "Optimizer": "SGD",
+            "Test Acc": 78.0448717948718,
+            "F1 Score": 0.8482834994462901,
+            "Time (mins)": 19.149759380022683
+        },
+        {
+            "Optimizer": "SGD_Momentum",
+            "Test Acc": 81.41025641025641,
+            "F1 Score": 0.8666666666666667,
+            "Time (mins)": 18.068388283252716
+        },
+        {
+            "Optimizer": "Adam",
+            "Test Acc": 83.65384615384616,
+            "F1 Score": 0.8819444444444444,
+            "Time (mins)": 18.24566397269567
+        },
+        {
+            "Optimizer": "RMSprop",
+            "Test Acc": 77.88461538461539,
+            "F1 Score": 0.8466666666666667,
+            "Time (mins)": 18.29088459412257
+        }
+    ],
+    "activation_results": [
+        {
+            "Activation": "ReLU",
+            "Test Acc": 74.67948717948718,
+            "F1 Score": 0.8304721030042919
+        },
+        {
+            "Activation": "LeakyReLU",
+            "Test Acc": 80.76923076923077,
+            "F1 Score": 0.8617511520737328
+        },
+        {
+            "Activation": "ELU",
+            "Test Acc": 79.96794871794873,
+            "F1 Score": 0.8581157775255391
+        },
+        {
+            "Activation": "Swish",
+            "Test Acc": 77.08333333333334,
+            "F1 Score": 0.8426842684268426
+        }
+    ]
+}

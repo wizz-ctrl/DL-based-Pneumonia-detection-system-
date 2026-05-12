@@ -1,0 +1,5 @@
+Component,Description,Test Acc (%),F1 Score,Parameters (M),Key Features,Improvement (%)
+Baseline CNN,"Simple 3-layer CNN, SGD, ReLU",82.05128205128204,0.871264367816092,25.78413,None (baseline),+0.00
++ Better Optimizer,Adam optimizer,80.76923076923077,0.8617511520737328,25.78413,"Adam, LeakyReLU",-1.28
++ Regularization,"Dropout, L2, Data Augmentation",87.98076923076923,0.9063670411985019,25.78413,Dropout + Augmentation + BN,+5.93
++ Transfer Learning,resnet18 pre-trained,90.86538461538461,0.9310761789600968,25.0,Pre-trained + Last 2 Layers,+8.81

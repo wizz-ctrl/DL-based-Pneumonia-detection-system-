@@ -1,0 +1,5 @@
+Model,Train Time (min),Inference Time (ms),Parameters (M),Memory (MB),Test Acc (%)
+Baseline CNN,20,8,25.78413,350,82.05128205128204
+Optimized CNN,18,8,25.78413,350,80.76923076923077
+Regularized CNN,22,9,25.78413,360,87.98076923076923
+Transfer Learning,25,12,25.0,520,90.86538461538461

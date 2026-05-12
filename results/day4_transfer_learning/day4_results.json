@@ -1,0 +1,61 @@
+{
+  "best_model": {
+    "architecture": "resnet18",
+    "strategy": "Last 2 Layers",
+    "test_accuracy": 90.86538461538461,
+    "test_f1": 0.9310761789600968,
+    "test_precision": 0.8810068649885584,
+    "test_recall": 0.9871794871794872,
+    "test_auc": 0.9714770984001754,
+    "improvement_over_day3": 2.884615384615387
+  },
+  "feature_extraction_results": {
+    "resnet50": {
+      "test_acc": 86.37820512820514,
+      "test_f1": 0.89281210592686,
+      "test_auc": 0.9317992548761779
+    },
+    "resnet18": {
+      "test_acc": 89.1025641025641,
+      "test_f1": 0.9166666666666666,
+      "test_auc": 0.9465264080648695
+    },
+    "vgg16": {
+      "test_acc": 85.57692307692307,
+      "test_f1": 0.8872180451127819,
+      "test_auc": 0.9349331580100811
+    },
+    "densenet121": {
+      "test_acc": 87.5,
+      "test_f1": 0.9025,
+      "test_auc": 0.9351632697786544
+    },
+    "efficientnet_b0": {
+      "test_acc": 86.21794871794873,
+      "test_f1": 0.8871391076115486,
+      "test_auc": 0.9398860398860399
+    }
+  },
+  "finetuning_results": {
+    "classifier_only": {
+      "description": "Classifier Only (Baseline)",
+      "test_acc": 89.1025641025641,
+      "test_f1": 0.9174757281553398
+    },
+    "last_1_layer": {
+      "description": "Last 1 Layer",
+      "test_acc": 88.62179487179486,
+      "test_f1": 0.9139393939393939
+    },
+    "last_2_layers": {
+      "description": "Last 2 Layers",
+      "test_acc": 90.86538461538461,
+      "test_f1": 0.9310761789600968
+    },
+    "last_3_layers": {
+      "description": "Last 3 Layers (Full Fine-tune)",
+      "test_acc": 90.22435897435898,
+      "test_f1": 0.927120669056153
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "error_analysis": {
+    "confusion_matrix": [
+      [
+        182,
+        52
+      ],
+      [
+        5,
+        385
+      ]
+    ],
+    "accuracy": 0.9086538461538461,
+    "precision": 0.8810068649885584,
+    "recall": 0.9871794871794872,
+    "f1_score": 0.9310761789600968,
+    "auc": 0.9714770984001754,
+    "false_positives": 52,
+    "false_negatives": 5,
+    "false_negative_rate": 1.282051282051282
+  },
+  "ablation_study": [
+    {
+      "Component": "Baseline CNN",
+      "Description": "Simple 3-layer CNN, SGD, ReLU",
+      "Test Acc (%)": 82.05128205128204,
+      "F1 Score": 0.871264367816092,
+      "Parameters (M)": 25.78413,
+      "Key Features": "None (baseline)",
+      "Improvement (%)": "+0.00"
+    },
+    {
+      "Component": "+ Better Optimizer",
+      "Description": "Adam optimizer",
+      "Test Acc (%)": 80.76923076923077,
+      "F1 Score": 0.8617511520737328,
+      "Parameters (M)": 25.78413,
+      "Key Features": "Adam, LeakyReLU",
+      "Improvement (%)": "-1.28"
+    },
+    {
+      "Component": "+ Regularization",
+      "Description": "Dropout, L2, Data Augmentation",
+      "Test Acc (%)": 87.98076923076923,
+      "F1 Score": 0.9063670411985019,
+      "Parameters (M)": 25.78413,
+      "Key Features": "Dropout + Augmentation + BN",
+      "Improvement (%)": "+5.93"
+    },
+    {
+      "Component": "+ Transfer Learning",
+      "Description": "resnet18 pre-trained",
+      "Test Acc (%)": 90.86538461538461,
+      "F1 Score": 0.9310761789600968,
+      "Parameters (M)": 25.0,
+      "Key Features": "Pre-trained + Last 2 Layers",
+      "Improvement (%)": "+8.81"
+    }
+  ],
+  "final_statistics": {
+    "total_improvement": 8.81410256410257,
+    "final_accuracy": 90.86538461538461,
+    "final_f1": 0.9310761789600968
+  }
+}
